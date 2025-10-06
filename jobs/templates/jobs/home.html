@@ -1,0 +1,13 @@
+{% extends "jobs/base.html" %}
+{% block title %}Home - Job Portal{% endblock %}
+{% block content %}
+<div class="text-center my-5">
+    <h1 class="display-4 mb-3 text-primary">Welcome to the Job Portal</h1>
+    <p class="lead mb-4">Find your dream job or post opportunities for top talent.</p>
+    <div class="d-grid gap-3 col-lg-4 mx-auto">
+        <a href="{% url 'candidate_dashboard' %}" class="btn btn-lg btn-success">Job Seeker</a>
+        <a href="{% url 'employer_dashboard' %}" class="btn btn-lg btn-info">Employer</a>
+        <a href="{% url 'job_post' %}" class="btn btn-lg btn-primary">Post a Job</a>
+    </div>
+</div>
+{% endblock %}
